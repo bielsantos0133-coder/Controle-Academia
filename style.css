@@ -1,0 +1,131 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background com gradiente animado */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, #6e00ff, #0099ff, #00ffcc);
+    background-size: 400% 400%;
+    animation: gradient 8s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradient {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Card estilo vidro (glassmorphism) */
+.login-container {
+    width: 350px;
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: aparecer 0.6s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+/* Inputs animados com label flutuante */
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 16px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.4);
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 12px #00eaff;
+}
+
+.input-box label {
+    position: absolute;
+    left: 12px;
+    top: 13px;
+    color: #ddd;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+    top: -10px;
+    left: 10px;
+    background: rgba(0,0,0,0.3);
+    padding: 0 5px;
+    border-radius: 5px;
+    font-size: 12px;
+    color: #00eaff;
+}
+
+/* Botão super estilizado */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #0099ff, #00eaff);
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    box-shadow: 0 0 12px rgba(0,255,255,0.4);
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(0,255,255,0.9);
+}
+
+#mensagem {
+    margin-top: 15px;
+    font-size: 14px;
+    color: white;
+}
+
+

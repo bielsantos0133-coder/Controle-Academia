@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Controle Financeiro - Academia</title>
+
+    <link rel="stylesheet" href="controle.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Controle Financeiro da Academia</h1>
+
+        <div class="dashboard">
+            <div class="box receita">
+                <h2>Receitas</h2>
+                <p id="receitaTotal">R$ 0,00</p>
+            </div>
+
+            <div class="box gastos">
+                <h2>Gastos</h2>
+                <p id="gastosTotal">R$ 0,00</p>
+            </div>
+
+            <div class="box lucro">
+                <h2>Lucro</h2>
+                <p id="lucroTotal">R$ 0,00</p>
+            </div>
+        </div>
+
+        <div class="form">
+            <h2>Adicionar Registro</h2>
+
+            <label>Tipo:</label>
+            <select id="tipo">
+                <option value="receita">Receita</option>
+                <option value="gasto">Gasto</option>
+            </select>
+
+            <label>Descrição:</label>
+            <input type="text" id="descricao">
+
+            <label>Valor (R$):</label>
+            <input type="number" id="valor" step="0.01">
+
+            <button onclick="adicionarRegistro()">Adicionar</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Descrição</th>
+                    <th>Valor</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelaRegistros"></tbody>
+        </table>
+
+    </div>
+
+    <script src="controle.js"></script>
+</body>
+</html>

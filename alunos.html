@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Alunos</title>
+    <link rel="stylesheet" href="alunos.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <header>
+        <h1 class="logo">Shadow Fitness — Controle de Alunos</h1>
+        <nav>
+            <a href="controle.html">Controle</a>
+            <a href="#pagantes">Pagantes</a>
+            <a href="#devedores">Devedores</a>
+        </nav>
+    </header>
+
+    <section class="cadastro">
+        <h2>Cadastrar Aluno</h2>
+
+        <div class="form-box">
+            <input id="nome" type="text" placeholder="Nome do aluno">
+            <select id="status">
+                <option value="pagante">Pagante</option>
+                <option value="devedor">Devedor</option>
+            </select>
+            <button onclick="cadastrarAluno()">Adicionar</button>
+        </div>
+    </section>
+
+    <section id="pagantes" class="lista">
+        <h2>Alunos Pagantes</h2>
+        <table id="tabelaPagantes">
+            <tr>
+                <th>Nome</th>
+                <th>Ação</th>
+            </tr>
+        </table>
+    </section>
+
+    <section id="devedores" class="lista">
+        <h2>Alunos Devedores</h2>
+        <table id="tabelaDevedores">
+            <tr>
+                <th>Nome</th>
+                <th>Ação</th>
+            </tr>
+        </table>
+    </section>
+
+    <footer>
+        <p>© 2026 Shadow Fitness — Todos os direitos reservados</p>
+    </footer>
+
+    <script src="alunos.js"></script>
+</body>
+</html>
